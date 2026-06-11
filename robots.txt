@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://server377.github.io/server377/sitemap.xml
